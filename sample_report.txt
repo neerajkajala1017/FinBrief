@@ -1,0 +1,48 @@
+NOTE: This is a fictional company and a made-up report, written only to demo FinBrief. None of the figures are real.
+
+Kestrel Home Appliances Ltd — Annual Report FY2025 (extract)
+Management Discussion and Analysis
+
+1. Overview of the year
+
+FY2025 was a year of steady growth for Kestrel Home Appliances. Revenue from operations rose 14.2% to ₹4,812 crore, compared with ₹4,214 crore in FY2024. Growth was led by the air conditioner and kitchen appliance segments, which together contributed 61% of revenue. Volumes grew 9.8%, while the rest of the growth came from price increases and a richer product mix.
+
+EBITDA increased 18.6% to ₹566 crore, and EBITDA margin improved by 44 basis points to 11.8%, from 11.3% last year. Profit after tax (PAT) was ₹331 crore, up 21.3% from ₹273 crore, giving a net profit margin of 6.9%. Earnings per share rose to ₹24.6 from ₹20.3. The Board has recommended a final dividend of ₹6.5 per share, up from ₹5.0.
+
+2. Segment performance
+
+Air conditioners: Revenue grew 22.4% to ₹1,742 crore on the back of an early and intense summer across North and West India. Inverter models now make up 78% of AC volumes, up from 69%. Segment EBIT margin rose to 12.9% from 11.6%, helped by higher in-house manufacturing of compressors at the Sri City plant.
+
+Kitchen appliances: Revenue rose 11.1% to ₹1,193 crore. Mixer grinders and chimneys grew in double digits, while the induction cooktop category was flat because of intense price competition from online-first brands. Segment EBIT margin was 10.4%, down from 10.9%, reflecting higher promotional spending on e-commerce platforms.
+
+Washing machines and refrigerators: Revenue grew 8.7% to ₹1,356 crore. Front-load washing machines grew 19%, while direct-cool refrigerators declined 4% as consumers shifted to frost-free models. Segment EBIT margin was stable at 8.2%.
+
+Small appliances and services: Revenue grew 6.0% to ₹521 crore. Annual maintenance contracts grew 15% and now cover 1.9 million households.
+
+3. Channels and distribution
+
+Modern trade and e-commerce together contributed 38% of revenue, up from 33% in FY2024. E-commerce alone grew 31% and is now 21% of revenue. General trade remains the largest channel at 62% of revenue, with the dealer network expanding by 1,150 outlets to 14,600 touchpoints, mostly in Tier 3 and Tier 4 towns. Average dealer receivable days improved to 41 from 46 after the company moved 70% of dealers onto a digital credit and ordering platform.
+
+4. Costs and margins
+
+Gross margin improved to 31.6% from 30.9%. Lower copper and aluminium prices in the first half offset higher freight costs in the second half, when Red Sea disruptions raised container rates. Employee costs rose 12.1% to ₹402 crore as the company added 600 people to its sales and service teams. Advertising and promotion spend was 4.1% of revenue, compared with 3.8% last year, mainly due to higher spending on online marketplaces.
+
+5. Balance sheet and cash flow
+
+Operating cash flow was ₹418 crore, compared with ₹297 crore in FY2024, as working capital days fell to 52 from 61. Inventory days rose slightly to 64 from 60 because the company built AC stock ahead of the FY2026 summer. Capital expenditure was ₹265 crore, mainly for the new refrigerator line at the Sri City plant. Free cash flow was ₹153 crore. Net debt fell to ₹96 crore from ₹212 crore, and net debt to EBITDA is now 0.17x. Return on capital employed (ROCE) improved to 19.4% from 17.2%.
+
+6. Key risks
+
+Weather dependence: Around 36% of revenue comes from air conditioners, so a mild or short summer can materially reduce sales and leave the company with excess inventory.
+
+Commodity prices: Copper, aluminium and steel make up about 45% of material costs. A 10% rise in these prices, if not passed on, would reduce EBITDA margin by roughly 120 basis points.
+
+Competition: Online-first brands are pricing aggressively in kitchen and small appliances. Management expects promotional intensity on e-commerce platforms to remain high.
+
+Import dependence: About 22% of components, including some compressors and electronic controllers, are imported, mainly from China. Supply disruptions or new duties could raise costs and delay launches.
+
+Regulation: Revised BEE energy-efficiency star ratings for air conditioners and refrigerators take effect from January 2026, which will require redesign of several models and may raise product costs by 3% to 5%.
+
+7. Outlook for FY2026
+
+Management expects revenue growth of 12% to 15% in FY2026, with EBITDA margin in the range of 11.5% to 12.5%. The new refrigerator line is expected to start production in the second quarter and reach full capacity of 600,000 units a year by the fourth quarter. The company plans capital expenditure of about ₹300 crore, funded from internal accruals. It also plans to launch a premium range of connected appliances and to expand its service network to 1,000 additional pin codes. Management will continue to target a dividend payout of 25% to 30% of PAT.

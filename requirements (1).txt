@@ -1,0 +1,5 @@
+transformers==5.24.1
+torch
+numpy
+pypdf
+huggingface_hub>=1.16,<3
